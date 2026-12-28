@@ -50,7 +50,7 @@
 | 5 | 溢出判断侧重进位信息 | 需要完整覆盖教学中的多判据比较 | 并列展示进位异或法、双符号位法和真值范围法，并用红色状态栏提示 | `overflow_judge()`、界面状态栏 |
 | 6 | 算法与界面耦合，所有逻辑集中在一个脚本中 | 便于分工、测试和维护 | 拆分为核心计算、Step 数据模型、Tkinter 界面和测试四个部分 | `complement_core.py`、`ui_window.py`、`test_complement.py` |
 | 7 | 初稿只通过手工运行验证 | 需要可复现、可回归的验证方式 | 增加输入范围异常处理和 10 个单元测试，覆盖正负溢出、求补、越界等边界 | `test_complement.py` |
-| 8 | 文档仅有简单的运行说明 | 需要满足交付、协作和开源的完整要求 | 完善 README 的安装运行步骤、运行截图、贡献者与 MIT 协议；补充汇报 PPT 和本设计说明 | `README.md`、`LICENSE`、汇报 PPT、本文件 |
+| 8 | 文档仅有简单的运行说明 | 需要满足交付、协作和开源的完整要求 | 完善 README 的安装运行步骤、运行截图、贡献者与 MIT 协议；补充汇报 PPT、本设计说明和 AI 协作过程记录 | `README.md`、`LICENSE`、汇报 PPT、本文件、`AI_Prompts_Log.md` |
 | 9 | 初稿未明确仓库协作流程 | 需要体现团队协作和版本管理过程 | 约定 `main` 保持可演示，文档与功能变更使用分支和 Pull Request 合并，保留提交历史 | GitHub 仓库、`docs/*` 分支、Pull Request 记录 |
 
 ### 2.1 审核后形成的设计结论
@@ -308,6 +308,7 @@ python -m pytest test_complement.py -v
 | `README.md` | 安装运行、截图、演示流程、Git 工作流与开发心得 |
 | `LICENSE` | MIT 开源协议 |
 | `Project_Requirements_and_Design.md` | 本文件：需求、设计与选题审核阶段的修改完善记录 |
+| `AI_Prompts_Log.md` | AI 结对编程与 Vibe Coding 过程记录 |
 | `补码加减法运算模拟器_作业汇报.pptx` | 课堂汇报 PPT（含演讲者备注） |
 | `docs/images/` | 运行截图素材 |
 
