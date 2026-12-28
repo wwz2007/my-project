@@ -13,6 +13,7 @@
 ## 项目文档
 
 - [项目需求与设计说明](Project_Requirements_and_Design.md)：包含需求分析、总体设计、选题审核阶段的修改完善记录和测试验证。
+- [补码加减法运算模拟器_作业汇报.pptx](补码加减法运算模拟器_作业汇报.pptx)：课程大作业汇报 PPT（含演讲者备注）。
 
 ## 功能特性
 
@@ -172,6 +173,7 @@ source .venv/bin/activate
 ├── test_complement.py     # 单元测试：10 个用例
 ├── README.md
 ├── Project_Requirements_and_Design.md  # 需求与设计说明
+├── 补码加减法运算模拟器_作业汇报.pptx  # 课程汇报 PPT
 ├── LICENSE                # MIT 开源协议
 ├── .gitignore
 └── docs/
@@ -213,6 +215,8 @@ source .venv/bin/activate
 只要任一判据成立，程序即标记溢出，并在界面中提示。
 
 ## 成果演示（课堂）
+
+汇报 PPT：[补码加减法运算模拟器_作业汇报.pptx](补码加减法运算模拟器_作业汇报.pptx)（含演讲者备注）
 
 ### 演示前
 
