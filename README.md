@@ -14,6 +14,7 @@
 
 - [项目需求与设计说明](Project_Requirements_and_Design.md)：包含需求分析、总体设计、选题审核阶段的修改完善记录和测试验证。
 - [补码加减法运算模拟器_作业汇报.pptx](补码加减法运算模拟器_作业汇报.pptx)：课程大作业汇报 PPT（含演讲者备注）。
+- [AI 结对编程与 Vibe Coding 过程记录](AI_Prompts_Log.md)：记录提示词、AI 输出、人工修订与验证过程。
 
 ## 功能特性
 
@@ -173,6 +174,7 @@ source .venv/bin/activate
 ├── test_complement.py     # 单元测试：10 个用例
 ├── README.md
 ├── Project_Requirements_and_Design.md  # 需求与设计说明
+├── AI_Prompts_Log.md      # AI 结对编程与 Vibe Coding 过程记录
 ├── 补码加减法运算模拟器_作业汇报.pptx  # 课程汇报 PPT
 ├── LICENSE                # MIT 开源协议
 ├── .gitignore
