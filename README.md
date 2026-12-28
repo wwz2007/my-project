@@ -10,6 +10,10 @@
 | 演示方式 | 图形界面分步演示 + 命令行演示 |
 | 开源协议 | MIT |
 
+## 项目文档
+
+- [项目需求与设计说明](Project_Requirements_and_Design.md)：包含需求分析、总体设计、选题审核阶段的修改完善记录和测试验证。
+
 ## 功能特性
 
 - **分步运算过程**：补码转换 →（减法时）求补 → 逐位相加 → 溢出判断，每一步都可用「上一步 / 下一步 / 自动播放」查看。
@@ -58,10 +62,10 @@ git clone https://github.com/wwz2007/my-project.git
 cd my-project
 ```
 
-如果已经拿到了项目文件夹，直接进入项目根目录即可，不需要再次克隆。例如在 Windows PowerShell 中：
+如果已经拿到了项目文件夹，直接进入项目根目录即可，不需要再次克隆。例如项目位于桌面的 `my-project` 时：
 
 ```powershell
-cd "C:\补码加减法运算模拟器"
+cd "$env:USERPROFILE\Desktop\my-project"
 ```
 
 ### 2. 检查运行环境
@@ -167,6 +171,7 @@ source .venv/bin/activate
 ├── ui_window.py           # Tkinter 界面：位网格、进位行、步骤播放、溢出提示
 ├── test_complement.py     # 单元测试：10 个用例
 ├── README.md
+├── Project_Requirements_and_Design.md  # 需求与设计说明
 ├── LICENSE                # MIT 开源协议
 ├── .gitignore
 └── docs/
@@ -260,6 +265,8 @@ git push -u origin feature/功能名
 ```
 
 在 GitHub 上创建 Pull Request，说明改动内容；由另一位组员检查后再合并到 `main`，避免直接改动主分支。
+
+本仓库的文档和演示材料变更均通过分支与 Pull Request 合并，提交、分支和合并记录可在 [Pull requests](https://github.com/wwz2007/my-project/pulls) 页面查看。
 
 5. **同步与解决冲突**：合并后及时更新本地 `main`。若分支与 `main` 冲突，则合并 `main` 后手动解决：
 
